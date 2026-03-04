@@ -102,9 +102,9 @@ $OBJAVERSE_BASE_DIR/
 Please download the required pre-trained models and update the paths (`stable_diffusion_path`, `idarb_path`, `dino_path`) in your `.yaml` config files.
 
 * **Mat-PMG Checkpoint (Ours):** `[TODO: Insert Link]` *(Contains our trained U-Net; other modules are frozen and identical to IDARB)*
-* **IDARB Official Checkpoint:** `[TODO: Insert Link]` *(Used as the base model)*
-* **Stable Diffusion:** `sd21-base-zsnr-laionaes5`
-* **DINOv2 Base:** `dinov2-base`
+* **IDARB Official Checkpoint:** `IDArb(https://huggingface.co/lizb6626/IDArb/tree/main)` *(Used as the base model)*
+* **Stable Diffusion:** `sd21-base-zsnr-laionaes5`(https://huggingface.co/ByteDance/sd2.1-base-zsnr-laionaes5/tree/main)
+* **DINOv2 Base:** [`dinov2-base`](https://huggingface.co/facebook/dinov2-base)
 
 ## 4. Inference
 

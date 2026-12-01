@@ -1,6 +1,6 @@
 # Mat-PMG 
 
-Official PyTorch implementation of the paper **"Mat-PMG: Addressing Material Ambiguity in Object-Centric PBR Estimation via Part-aware Multimodal Guidance"** (ECCV 2026 Submission).
+Official PyTorch implementation of the paper **"Mat-PMG: Addressing Material Ambiguity in Object-Centric PBR Estimation via Part-aware Multimodal Guidance"** .
 
 ## 1. Installation
 

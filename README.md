@@ -153,10 +153,13 @@ accelerate launch --config_file configs/acc/2gpu.yaml \
 If you find our work or codebase useful, please consider citing:
 
 ```bibtex
-@inproceedings{anonymous2026matpmg,
-  title={Mat-PMG: Addressing Material Ambiguity in Object-Centric PBR Estimation via Part-aware Multimodal Guidance},
-  author={Anonymous},
-  booktitle={European Conference on Computer Vision (ECCV)},
-  year={2026}
+@misc{shen2026matpmgaddressingmaterialambiguity,
+      title={Mat-PMG: Addressing Material Ambiguity in Object-Centric PBR Estimation via Part-aware Multimodal Guidance}, 
+      author={Guanlin Shen and Jingwei Huang and Hao Pan and Bin Wang},
+      year={2026},
+      eprint={2612.01532},
+      archivePrefix={arXiv},
+      primaryClass={cs.CV},
+      url={https://arxiv.org/abs/2612.01532}, 
 }
 ```

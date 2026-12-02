@@ -93,7 +93,6 @@ $OBJAVERSE_BASE_DIR/
     ├── part_descriptions_resorted/   # Filtered part-wise descriptions
     └── mask_maps/                    # Explicit colored mask maps
 ```
-*(Test data download link: `https://pan.baidu.com/s/1UtbePLMWOx3c4epVSxMxOw?pwd=7y4q`)*
 
 ---
 

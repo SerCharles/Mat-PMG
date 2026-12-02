@@ -93,7 +93,7 @@ $OBJAVERSE_BASE_DIR/
     ├── part_descriptions_resorted/   # Filtered part-wise descriptions
     └── mask_maps/                    # Explicit colored mask maps
 ```
-*(Test data download link: `[TODO: Insert Link]`)*
+*(Test data download link: `https://pan.baidu.com/s/1UtbePLMWOx3c4epVSxMxOw?pwd=7y4q`)*
 
 ---
 
@@ -101,7 +101,7 @@ $OBJAVERSE_BASE_DIR/
 
 Please download the required pre-trained models and update the paths (`stable_diffusion_path`, `idarb_path`, `dino_path`) in your `.yaml` config files.
 
-* **Mat-PMG Checkpoint (Ours):** `[TODO: Insert Link]` *(Contains our trained U-Net; other modules are frozen and identical to IDARB)*
+* **Mat-PMG Checkpoint (Ours):** [`Ours`](https://pan.baidu.com/s/1f7d8wjdANOgz__c58BZ2og?pwd=79cs) *(Contains our trained U-Net; other modules are frozen and identical to IDARB)*
 * **IDARB Official Checkpoint:** [`IDArb`](https://huggingface.co/lizb6626/IDArb/tree/main) *(Used as the base model)*
 * **Stable Diffusion:** [`sd21-base-zsnr-laionaes5`](https://huggingface.co/ByteDance/sd2.1-base-zsnr-laionaes5/tree/main)
 * **DINOv2 Base:** [`dinov2-base`](https://huggingface.co/facebook/dinov2-base)
